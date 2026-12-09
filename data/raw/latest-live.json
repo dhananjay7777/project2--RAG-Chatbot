@@ -1,6 +1,6 @@
 {
-  "run_id": "20261208T154740Z-c6e666dd",
-  "generated_at": "2026-12-08T15:47:40.513783Z",
+  "run_id": "20261209T181208Z-1217380a",
+  "generated_at": "2026-12-09T18:12:08.402781Z",
   "promotion_ready": true,
   "records": [
     {
@@ -15,19 +15,19 @@
           "Nippon India Value Fund Direct Growth"
         ],
         "isin": [],
-        "effective_date": "2026-12-07",
-        "fetched_at": "2026-12-08T15:47:31.732913Z",
-        "content_sha256": "dbae2bc4cd613d1968a079fd4d87ff0ba6881a53807a7f07fd1929c9f8c265fc",
+        "effective_date": "2026-12-09",
+        "fetched_at": "2026-12-09T18:11:59.485217Z",
+        "content_sha256": "000f72992c2580d8e4ee6c2e1af475d67fcee1ec8fe8d1e66fe9822b7f9bd48a",
         "parser_version": "1.0.0",
         "status": "active",
-        "supersedes": "groww-nippon-india-value-fund-direct-growth@359ecb8a89a9",
-        "artifact_path": "groww-nippon-india-value-fund-direct-growth/dbae2bc4cd613d1968a079fd4d87ff0ba6881a53807a7f07fd1929c9f8c265fc.html",
+        "supersedes": "groww-nippon-india-value-fund-direct-growth@dbae2bc4cd61",
+        "artifact_path": "groww-nippon-india-value-fund-direct-growth/000f72992c2580d8e4ee6c2e1af475d67fcee1ec8fe8d1e66fe9822b7f9bd48a.html",
         "fetch_mode": "http",
         "final_url": "https://groww.in/mutual-funds/nippon-india-value-fund-direct-growth",
         "last_error": null
       },
       "changed": true,
-      "previous_content_sha256": "359ecb8a89a98593d0eca1be501caf040dfdd34a047d308316a313a909c5c6a6"
+      "previous_content_sha256": "dbae2bc4cd613d1968a079fd4d87ff0ba6881a53807a7f07fd1929c9f8c265fc"
     },
     {
       "source": {
@@ -41,19 +41,19 @@
           "Tata Multi Asset Allocation Fund Direct Growth"
         ],
         "isin": [],
-        "effective_date": "2026-12-07",
-        "fetched_at": "2026-12-08T15:47:32.521657Z",
-        "content_sha256": "763bdc5a1b2b362a1700a255927fdd97dc670f97c5ecc7325a0b1ff44f696271",
+        "effective_date": "2026-12-08",
+        "fetched_at": "2026-12-09T18:12:01.355304Z",
+        "content_sha256": "4ea7a8854452d6ed9c439bd1c4e874b12b1c18318c17e5adb36a283d665f1982",
         "parser_version": "1.0.0",
         "status": "active",
-        "supersedes": "groww-tata-multi-asset-allocation-fund-direct-growth@97c3e1a09eac",
-        "artifact_path": "groww-tata-multi-asset-allocation-fund-direct-growth/763bdc5a1b2b362a1700a255927fdd97dc670f97c5ecc7325a0b1ff44f696271.html",
+        "supersedes": "groww-tata-multi-asset-allocation-fund-direct-growth@763bdc5a1b2b",
+        "artifact_path": "groww-tata-multi-asset-allocation-fund-direct-growth/4ea7a8854452d6ed9c439bd1c4e874b12b1c18318c17e5adb36a283d665f1982.html",
         "fetch_mode": "http",
         "final_url": "https://groww.in/mutual-funds/tata-multi-asset-allocation-fund-direct-growth",
         "last_error": null
       },
       "changed": true,
-      "previous_content_sha256": "97c3e1a09eac3572722b6db8055eb7142b9df0c622fb020ac9d8f2ee6028fc89"
+      "previous_content_sha256": "763bdc5a1b2b362a1700a255927fdd97dc670f97c5ecc7325a0b1ff44f696271"
     },
     {
       "source": {
@@ -67,19 +67,19 @@
           "Kotak Multi Asset Allocation Fund Direct Growth"
         ],
         "isin": [],
-        "effective_date": "2026-12-07",
-        "fetched_at": "2026-12-08T15:47:34.625812Z",
-        "content_sha256": "ea63007a9e67035e4c4d982898fe43622b14796e1b5e14178a8fc947c8b48c6b",
+        "effective_date": "2026-12-09",
+        "fetched_at": "2026-12-09T18:12:02.374011Z",
+        "content_sha256": "8b66bfc0f84f156559159f2e9406d1901ffcef4d2bc6482f6e6eec23303ce257",
         "parser_version": "1.0.0",
         "status": "active",
-        "supersedes": "groww-kotak-multi-asset-allocation-fund-direct-growth@f79f02b4b4f2",
-        "artifact_path": "groww-kotak-multi-asset-allocation-fund-direct-growth/ea63007a9e67035e4c4d982898fe43622b14796e1b5e14178a8fc947c8b48c6b.html",
+        "supersedes": "groww-kotak-multi-asset-allocation-fund-direct-growth@ea63007a9e67",
+        "artifact_path": "groww-kotak-multi-asset-allocation-fund-direct-growth/8b66bfc0f84f156559159f2e9406d1901ffcef4d2bc6482f6e6eec23303ce257.html",
         "fetch_mode": "http",
         "final_url": "https://groww.in/mutual-funds/kotak-multi-asset-allocation-fund-direct-growth",
         "last_error": null
       },
       "changed": true,
-      "previous_content_sha256": "f79f02b4b4f233b26f4ccf2156b86fc68d716a998f2847ace1e756503246e202"
+      "previous_content_sha256": "ea63007a9e67035e4c4d982898fe43622b14796e1b5e14178a8fc947c8b48c6b"
     },
     {
       "source": {
@@ -93,19 +93,19 @@
           "Franklin India Multi Cap Fund Direct Growth"
         ],
         "isin": [],
-        "effective_date": "2026-12-07",
-        "fetched_at": "2026-12-08T15:47:36.729869Z",
-        "content_sha256": "4408dcdedbf05b9a10050fdd851d54b397aa0b8e0063ae6b9bce3d00895d8419",
+        "effective_date": "2026-12-09",
+        "fetched_at": "2026-12-09T18:12:04.500905Z",
+        "content_sha256": "9412e91117328e777b843aed8e713f4cd57161e6a116509e8f79e34fae64c0ee",
         "parser_version": "1.0.0",
         "status": "active",
-        "supersedes": "groww-franklin-india-multi-cap-fund-direct-growth@65d65c8343ae",
-        "artifact_path": "groww-franklin-india-multi-cap-fund-direct-growth/4408dcdedbf05b9a10050fdd851d54b397aa0b8e0063ae6b9bce3d00895d8419.html",
+        "supersedes": "groww-franklin-india-multi-cap-fund-direct-growth@4408dcdedbf0",
+        "artifact_path": "groww-franklin-india-multi-cap-fund-direct-growth/9412e91117328e777b843aed8e713f4cd57161e6a116509e8f79e34fae64c0ee.html",
         "fetch_mode": "http",
         "final_url": "https://groww.in/mutual-funds/franklin-india-multi-cap-fund-direct-growth",
         "last_error": null
       },
       "changed": true,
-      "previous_content_sha256": "65d65c8343ae7daaed57af724194945d15d72985aa30fe6ae60fc63bbb747290"
+      "previous_content_sha256": "4408dcdedbf05b9a10050fdd851d54b397aa0b8e0063ae6b9bce3d00895d8419"
     },
     {
       "source": {
@@ -119,19 +119,19 @@
           "Samco Mid Cap Fund Direct Growth"
         ],
         "isin": [],
-        "effective_date": "2026-12-07",
-        "fetched_at": "2026-12-08T15:47:38.907837Z",
-        "content_sha256": "573a951f02a80e3718a28c91eb2fda859751e417f32cbaf35d7674396f5433b9",
+        "effective_date": "2026-12-09",
+        "fetched_at": "2026-12-09T18:12:06.332424Z",
+        "content_sha256": "5612cad3a9908e44d4ea4a87b8ca1e43405a36cddf529c565becc93357af6811",
         "parser_version": "1.0.0",
         "status": "active",
-        "supersedes": "groww-samco-mid-cap-fund-direct-growth@a65221d9fd50",
-        "artifact_path": "groww-samco-mid-cap-fund-direct-growth/573a951f02a80e3718a28c91eb2fda859751e417f32cbaf35d7674396f5433b9.html",
+        "supersedes": "groww-samco-mid-cap-fund-direct-growth@573a951f02a8",
+        "artifact_path": "groww-samco-mid-cap-fund-direct-growth/5612cad3a9908e44d4ea4a87b8ca1e43405a36cddf529c565becc93357af6811.html",
         "fetch_mode": "http",
         "final_url": "https://groww.in/mutual-funds/samco-mid-cap-fund-direct-growth",
         "last_error": null
       },
       "changed": true,
-      "previous_content_sha256": "a65221d9fd50fd5dacf1f19e192eb71ba705bf6c500fb28ac021a0bfb5e3ad43"
+      "previous_content_sha256": "573a951f02a80e3718a28c91eb2fda859751e417f32cbaf35d7674396f5433b9"
     }
   ]
 }
