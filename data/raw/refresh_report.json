@@ -1,37 +1,37 @@
 {
-  "run_at": "2026-12-14T21:22:19Z",
+  "run_at": "2026-12-16T00:38:10Z",
   "promotion_ready": true,
   "active_sources": 5,
   "headless_used": false,
   "sources": [
     {
       "source_id": "groww-franklin-india-multi-cap-fund-direct-growth",
-      "previous_sha256": "55878b85d9f783f2fd917c7718c3784932f53575669b510f4ed9d5776cadffcb",
-      "new_sha256": "4f1f65ff507e81f68cb52e33d95e76569de4c41bb2aa70683935da39af962fa3",
+      "previous_sha256": "4f1f65ff507e81f68cb52e33d95e76569de4c41bb2aa70683935da39af962fa3",
+      "new_sha256": "f77f75a1d173a72054870a0c4da823da9260fe8a5ad8422fc08f837e85a6d268",
       "changed": true
     },
     {
       "source_id": "groww-kotak-multi-asset-allocation-fund-direct-growth",
-      "previous_sha256": "cccfdb67b641a22a280018db26fb5957b5542d4e7dbdc43d4789b8e630610245",
-      "new_sha256": "ff51bf0348b6635ca194e5848e679c20b4461cd78e78e460723f31fbb015b968",
+      "previous_sha256": "ff51bf0348b6635ca194e5848e679c20b4461cd78e78e460723f31fbb015b968",
+      "new_sha256": "0a9253ae1b4a486ebe23e2c609a42bfc0edb4175d1361159e318285ff9484a87",
       "changed": true
     },
     {
       "source_id": "groww-nippon-india-value-fund-direct-growth",
-      "previous_sha256": "15b0acb5d8cf78a8b64e3fb5b5755889af10e9378a40f7d8cfe2579fabd36fe0",
-      "new_sha256": "730752846c2e46de739324a6cd35ea44a66a0e15665097b9695c02faa93ae645",
+      "previous_sha256": "730752846c2e46de739324a6cd35ea44a66a0e15665097b9695c02faa93ae645",
+      "new_sha256": "4b749e385f0f695ca75f526aadba672d8d4b69f7bd60b0c1df55a00ed8708f57",
       "changed": true
     },
     {
       "source_id": "groww-samco-mid-cap-fund-direct-growth",
-      "previous_sha256": "7d043a801614421800a500551b5f974a0c2f5f2bd5f94688e07994c229d6c054",
-      "new_sha256": "767d3ddf4f92eaeb921a3b668ad2fc96ac98251119ce1a4c5beb1d64e18783ea",
+      "previous_sha256": "767d3ddf4f92eaeb921a3b668ad2fc96ac98251119ce1a4c5beb1d64e18783ea",
+      "new_sha256": "0fa2008a56b6fa7801e70ec0d7e85c33e48a456b5d45eb74a786fa06da40b7ba",
       "changed": true
     },
     {
       "source_id": "groww-tata-multi-asset-allocation-fund-direct-growth",
-      "previous_sha256": "f8f7dc46afafff866802945f6060faa86b0cadc960470a57e44dd40faa8329ad",
-      "new_sha256": "82a496bc9f63a84c0d5149dadde70f5ecdc399dbf0ea29c854d3e399c0d8098a",
+      "previous_sha256": "82a496bc9f63a84c0d5149dadde70f5ecdc399dbf0ea29c854d3e399c0d8098a",
+      "new_sha256": "c0410d48bbcc9726637002ac6d090e0d1afd6f5f1c700b8e7438298534f46b05",
       "changed": true
     }
   ],
