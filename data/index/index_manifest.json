@@ -1,7 +1,7 @@
 {
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "chunk_count": 29,
-  "built_at": "2027-01-01T13:03:51.613318Z",
+  "built_at": "2027-01-02T11:42:05.744188Z",
   "records": {
     "groww-nippon-india-value-fund-direct-growth#001": "db2bf550a1bdb94f670235dff88f3b412c998109944966d66a41007a4a1ed5eb",
     "groww-nippon-india-value-fund-direct-growth#002": "6384cd0e91a2e2af95143696412fef11533358f573943f80772826101e9e96df",
@@ -13,24 +13,24 @@
     "groww-tata-multi-asset-allocation-fund-direct-growth#003": "924d6b579e5259ea6837055a02b4d7df030a8c27aaf5fc98756943a17dcc987d",
     "groww-tata-multi-asset-allocation-fund-direct-growth#004": "88903b72337c5a22444b4013a1c581781cdf26c5d2f18a75bbf1d1cea81e6479",
     "groww-tata-multi-asset-allocation-fund-direct-growth#005": "166545d531b120bfb6a2c876bd972aa42dfe967316a96a1706bc216f38284096",
-    "groww-tata-multi-asset-allocation-fund-direct-growth#006": "ebb989fc246e684a064dbce2c7a3a9e273c17a1bb9fa5067b9e6ec85615b107e",
+    "groww-tata-multi-asset-allocation-fund-direct-growth#006": "276e2f0033e0f9d98e3265f3c5034c42686de5dfcddae5c43ad4d6186d6e77f5",
     "groww-kotak-multi-asset-allocation-fund-direct-growth#001": "8a231d9c22515bfb1df5b89e9631c6b37a92608843a0ab51fcb4f4a7a1d58db3",
     "groww-kotak-multi-asset-allocation-fund-direct-growth#002": "6384cd0e91a2e2af95143696412fef11533358f573943f80772826101e9e96df",
     "groww-kotak-multi-asset-allocation-fund-direct-growth#003": "924d6b579e5259ea6837055a02b4d7df030a8c27aaf5fc98756943a17dcc987d",
     "groww-kotak-multi-asset-allocation-fund-direct-growth#004": "88903b72337c5a22444b4013a1c581781cdf26c5d2f18a75bbf1d1cea81e6479",
     "groww-kotak-multi-asset-allocation-fund-direct-growth#005": "166545d531b120bfb6a2c876bd972aa42dfe967316a96a1706bc216f38284096",
-    "groww-kotak-multi-asset-allocation-fund-direct-growth#006": "ebb989fc246e684a064dbce2c7a3a9e273c17a1bb9fa5067b9e6ec85615b107e",
+    "groww-kotak-multi-asset-allocation-fund-direct-growth#006": "276e2f0033e0f9d98e3265f3c5034c42686de5dfcddae5c43ad4d6186d6e77f5",
     "groww-franklin-india-multi-cap-fund-direct-growth#001": "0951479c604af0d534c75162f821607ccce2085efd8ee654f1ba5b3e70b02fe2",
     "groww-franklin-india-multi-cap-fund-direct-growth#002": "6384cd0e91a2e2af95143696412fef11533358f573943f80772826101e9e96df",
     "groww-franklin-india-multi-cap-fund-direct-growth#003": "924d6b579e5259ea6837055a02b4d7df030a8c27aaf5fc98756943a17dcc987d",
     "groww-franklin-india-multi-cap-fund-direct-growth#004": "88903b72337c5a22444b4013a1c581781cdf26c5d2f18a75bbf1d1cea81e6479",
     "groww-franklin-india-multi-cap-fund-direct-growth#005": "166545d531b120bfb6a2c876bd972aa42dfe967316a96a1706bc216f38284096",
-    "groww-franklin-india-multi-cap-fund-direct-growth#006": "13b933dcd2478c6db84ec4cf894bc09b083d0dac38f2b5dca846f36ec48d6289",
+    "groww-franklin-india-multi-cap-fund-direct-growth#006": "1d637c135090433b9695f9e9df785d2d02d91027e715e132129159e817b612bc",
     "groww-samco-mid-cap-fund-direct-growth#001": "ae2cb8283188e7387a9090f3774a13a3228fbbeb6b78558feeade4bbd8eaea9d",
     "groww-samco-mid-cap-fund-direct-growth#002": "6384cd0e91a2e2af95143696412fef11533358f573943f80772826101e9e96df",
     "groww-samco-mid-cap-fund-direct-growth#003": "924d6b579e5259ea6837055a02b4d7df030a8c27aaf5fc98756943a17dcc987d",
     "groww-samco-mid-cap-fund-direct-growth#004": "88903b72337c5a22444b4013a1c581781cdf26c5d2f18a75bbf1d1cea81e6479",
     "groww-samco-mid-cap-fund-direct-growth#005": "166545d531b120bfb6a2c876bd972aa42dfe967316a96a1706bc216f38284096",
-    "groww-samco-mid-cap-fund-direct-growth#006": "1cf7720eb1e95e70b4deec35645470452198c523757f23be0370d2fbb4a78d70"
+    "groww-samco-mid-cap-fund-direct-growth#006": "cbf0a5ca25bbd3439d412fe08392df009830868e8fc67f5f5177e0b078c0d1b7"
   }
 }
